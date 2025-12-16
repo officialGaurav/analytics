@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: intl-drive-web
+  description: International DRIVE web application
+  annotations:
+    genmills.com/maintenance-number: "2330"
+    genmills.com/servicenow-support-group: rahul.gupta@genmills.com
+    genmills.com/primary-owner: Rahul.Gupta@genmills.com
+    genmills.com/secondary-owner: Kamlesh.Shinde@genmills.com
+    genmills.com/solution-manager: Gautam.Roy@genmills.com
+    genmills.com/support-email: rahul.gupta@genmills.com
+    github.com/project-slug: gmi-common/intl-drive-web
+    backstage.io/source-template: template:default/create-project
+spec:
+  type: website
+  owner: group:default/github_intl_drive_write
+  lifecycle: production

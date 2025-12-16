@@ -1,0 +1,5 @@
+apiVersion: v2
+name: intl-drive-web
+description: A Helm chart for intl-drive-web
+type: application
+version: 1.0.0
